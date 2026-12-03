@@ -585,3 +585,4 @@ html:not(.js) .score-stars{background-size:98% 100%,100% 100%;}
 .inc-need li::before{-webkit-mask:none;mask:none;width:8px;height:8px;left:4px;top:.6em;}
 .inc-need li strong{display:block;color:var(--craie);font-weight:600;}
 @media (max-width:820px){.included{grid-template-columns:1fr;}}
+.logo-track img.logo-wide{height:48%;}
