@@ -152,7 +152,7 @@
       "name": "Pouvez-vous jouer avec le DJ que nous avons déjà réservé ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. La formule Passage sur la soirée comprend une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste."
+        "text": "Oui. La formule Passage sur la soirée (349 €, hors déplacement) comprend une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste."
       }
     },
     {
@@ -254,7 +254,7 @@
         </div>
         <div class="offer">
           <span class="offer-name">Passage sur la soirée</span>
-          <span class="offer-price">Sur devis</span>
+          <span class="offer-price">349&nbsp;€<small>1 h, hors déplacement</small></span>
           <p>Votre DJ est déjà réservé&nbsp;? Je suis présent une heure et j'interviens trois fois dix minutes au sax pour relancer la piste.</p>
         </div>
       </div>
@@ -278,7 +278,33 @@
         </div>
       </div>
     </div>
-    <p class="offers-note">Interventions dans tout le Nord et les Hauts-de-France, à Paris et en Belgique. <a href="#contact">Vérifier ma date</a></p>
+    <p class="offers-note">Interventions dans tout le Nord et les Hauts-de-France, à Paris et en Belgique. <a href="#deplacement">Calculer mon déplacement</a></p>
+  </div>
+</section>
+
+<section class="section" id="deplacement">
+  <div class="wrap">
+    <h2 style="max-width:19ch">Combien coûte le déplacement&nbsp;?</h2>
+    <p class="lede reveal">Le déplacement est offert jusqu'à 30&nbsp;km de Valenciennes. Au-delà, chaque kilomètre en plus est compté 0,50&nbsp;€ à l'aller et au retour. Cherchez votre lieu de réception ou cliquez sur la carte.</p>
+    <div class="dep reveal">
+      <div class="dep-panel">
+        <form class="dep-form" id="dep-form" role="search" autocomplete="off">
+          <label for="dep-q">Ville ou adresse du lieu</label>
+          <div class="dep-field">
+            <input id="dep-q" type="search" placeholder="Ex. Lille, Arras, Mons…" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="dep-suggest">
+            <button type="submit" class="btn btn-primary">Calculer</button>
+          </div>
+          <ul class="dep-suggest" id="dep-suggest" role="listbox" hidden></ul>
+        </form>
+        <div class="dep-result" id="dep-result" aria-live="polite" data-state="idle">
+          <p class="dep-status">Le prix s'affiche ici, calculé sur la distance par la route depuis Valenciennes centre.</p>
+        </div>
+      </div>
+      <div class="dep-mapwrap">
+        <div class="dep-map" id="dep-map" role="application" aria-label="Carte : cliquez sur votre lieu pour calculer le déplacement"></div>
+        <p class="dep-legend"><span aria-hidden="true"></span>Zone en pointillés : déplacement offert (environ 30 km par la route)</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -315,27 +341,63 @@
   </div>
 </section>
 
-<section class="section" id="avis">
+<section class="section reviews" id="avis">
   <div class="wrap">
     <div class="reviews-head">
       <h2>Ce qu'en disent les mariés</h2>
-      <p class="score"><strong>4,9/5</strong><span>6 avis vérifiés sur <a href="https://www.mariages.net/musique-mariage/sbsax--e272977/avis" target="_blank" rel="noopener">Mariages.net</a></span></p>
+      <div class="score reveal">
+        <div class="score-stars" aria-hidden="true">★★★★★</div>
+        <strong data-count="4.9" data-decimals="1" data-suffix="/5">4,9/5</strong>
+        <span>6 avis vérifiés sur <a href="https://www.mariages.net/musique-mariage/sbsax--e272977/avis" target="_blank" rel="noopener">Mariages.net</a></span>
+      </div>
     </div>
-    <blockquote>
-      <p class="quote-lead reveal">« Voir danser des invités alors qu'ils ne dansent pas habituellement, c'est pour dire comme il sait assurer l'ambiance&nbsp;! »</p>
-      <cite>Guillaume, mariage</cite>
-    </blockquote>
-    <div class="quotes reveal">
-      <blockquote class="tilt"><p><strong>Prestation en or</strong>« Saverio a été dès le début toujours disponible et à l'écoute, avec une gentillesse énorme. Il a su mettre l'ambiance et tous mes invités ont adoré sa présence&nbsp;! Je vous le recommande les yeux fermés. »</p><cite>Sonia, cocktail de mariage</cite></blockquote>
-      <blockquote class="tilt"><p><strong>Tout simplement incroyable</strong>« Tout était parfait, de la première prise de contact jusqu'à l'arrivée surprise pendant notre entrée au dîner. À l'écoute tout au long des préparatifs, avec une agilité remarquable pour répondre à nos demandes. »</p><cite>Marine &amp; Édouard, mariage</cite></blockquote>
-      <blockquote class="tilt"><p><strong>Prestation plus que réussie</strong>« Sérieux, à l'écoute, rien à dire. Ambiance jazz pour le vin d'honneur, puis electro après le repas. Génial&nbsp;! »</p><cite>Clément, mariage</cite></blockquote>
-      <blockquote class="tilt"><p><strong>Ambiance assurée</strong>« Un grand merci à SBSAX pour sa prestation de saxo au vin d'honneur ainsi que pendant la soirée, c'était le feu 🔥. Super professionnelle et super sympathique&nbsp;! Je recommande ++ »</p><cite>Sabrina &amp; Valentin, mariage</cite></blockquote>
-      <blockquote class="tilt"><p><strong>Excellente prestation</strong>« Émotions à l'église et bonne ambiance lors du vin d'honneur&nbsp;! Nous sommes ravis de la prestation lors de notre mariage. Je recommande&nbsp;! »</p><cite>Laurène, mariage</cite></blockquote>
-      <blockquote class="tilt"><p><strong>SBSAX est juste parfait</strong>« C'est le terme exact. Sa gentillesse, son écoute, son professionnalisme et son talent de musicien vous assureront une soirée mémorable. »</p><cite>Guillaume, mariage</cite></blockquote>
-    </div>
+    <figure class="rv-lead reveal">
+      <img src="assets/foule_medium.jpg" alt="" width="1086" height="724" loading="lazy">
+      <span class="rv-mark" aria-hidden="true">«</span>
+      <blockquote><p>Voir danser des invités alors qu'ils ne dansent pas habituellement, c'est pour dire comme il sait assurer l'ambiance&nbsp;!</p></blockquote>
+      <figcaption><span class="rv-stars" aria-label="5 sur 5">★★★★★</span>Guillaume, mariage</figcaption>
+    </figure>
+  </div>
+  <div class="rv-marquee" aria-label="Avis des mariés">
+    <div class="rv-row"><div class="rv-track">
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="5 sur 5">★★★★★<i></i></div>
+          <blockquote><p class="rv-title">Prestation en or</p><p>« Saverio a été dès le début toujours disponible et à l'écoute, avec une gentillesse énorme. Il a su mettre l'ambiance et tous mes invités ont adoré sa présence&nbsp;! Je vous le recommande les yeux fermés. »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">S</span><span><strong>Sonia</strong>Cocktail de mariage</span></figcaption>
+        </figure>
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="5 sur 5">★★★★★<i></i></div>
+          <blockquote><p class="rv-title">Tout simplement incroyable</p><p>« Tout était parfait, de la première prise de contact jusqu'à l'arrivée surprise pendant notre entrée au dîner. À l'écoute tout au long des préparatifs. »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">MÉ</span><span><strong>Marine &amp; Édouard</strong>Mariage</span></figcaption>
+        </figure>
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="5 sur 5">★★★★★<i></i></div>
+          <blockquote><p class="rv-title">Prestation plus que réussie</p><p>« Sérieux, à l'écoute, rien à dire. Ambiance jazz pour le vin d'honneur, puis electro après le repas. Génial&nbsp;! »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">C</span><span><strong>Clément</strong>Mariage</span></figcaption>
+        </figure>
+    </div></div>
+    <div class="rv-row rv-row-rev"><div class="rv-track">
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="4 sur 5">★★★★<i>★</i></div>
+          <blockquote><p class="rv-title">Ambiance assurée</p><p>« Un grand merci à SBSAX pour sa prestation de saxo au vin d'honneur ainsi que pendant la soirée, c'était le feu 🔥. Super professionnelle et super sympathique&nbsp;! »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">SV</span><span><strong>Sabrina &amp; Valentin</strong>Mariage</span></figcaption>
+        </figure>
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="5 sur 5">★★★★★<i></i></div>
+          <blockquote><p class="rv-title">Excellente prestation</p><p>« Émotions à l'église et bonne ambiance lors du vin d'honneur&nbsp;! Nous sommes ravis de la prestation lors de notre mariage. Je recommande&nbsp;! »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">L</span><span><strong>Laurène</strong>Mariage</span></figcaption>
+        </figure>
+        <figure class="rv-card">
+          <div class="rv-stars" aria-label="5 sur 5">★★★★★<i></i></div>
+          <blockquote><p class="rv-title">SBSAX est juste parfait</p><p>« C'est le terme exact. Sa gentillesse, son écoute, son professionnalisme et son talent de musicien vous assureront une soirée mémorable. »</p></blockquote>
+          <figcaption><span class="rv-avatar" aria-hidden="true">G</span><span><strong>Guillaume</strong>Mariage</span></figcaption>
+        </figure>
+    </div></div>
+  </div>
+  <div class="wrap">
     <div class="reviews-cta">
       <span>Vous avez fait appel à SBSAX&nbsp;? Votre avis aide d'autres couples à choisir.</span>
-      <a class="btn btn-quiet" href="https://g.page/r/CSGxoA9S36oGEBM/review" target="_blank" rel="noopener">Laisser un avis Google</a>
+      <a class="btn btn-primary" href="https://g.page/r/CSGxoA9S36oGEBM/review" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>Laisser un avis Google</a>
     </div>
   </div>
 </section>
@@ -381,7 +443,7 @@
       <details>
         <summary>Pouvez-vous jouer avec le DJ que nous avons déjà réservé&nbsp;?</summary>
         <div class="answer">
-          <p>Oui. C'est la formule «&nbsp;Passage sur la soirée&nbsp;»&nbsp;: une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste.</p>
+          <p>Oui. C'est la formule «&nbsp;Passage sur la soirée&nbsp;», à 349&nbsp;€ hors déplacement&nbsp;: une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste.</p>
         </div>
       </details>
       <details>
@@ -450,5 +512,6 @@
 </nav>
 
 <script src="site.js" defer></script>
+<script src="deplacement.js" defer></script>
 </body>
 </html>
