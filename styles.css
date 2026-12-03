@@ -494,3 +494,15 @@ html:not(.js) .score-stars{background-size:98% 100%,100% 100%;}
   .rv-track [aria-hidden="true"]{display:none;}
   .score-stars{background-size:98% 100%,100% 100%;}
 }
+
+/* ---------- Références ---------- */
+.refs{padding:clamp(36px,5vw,56px) 0 clamp(48px,7vw,80px);}
+.refs-title{font-size:15px;color:var(--craie-faint);margin-bottom:18px;}
+.refs-list{list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px clamp(22px,4vw,48px);}
+.refs-list li{
+  font-family:var(--display);text-transform:uppercase;font-size:clamp(26px,3.6vw,46px);line-height:1.1;
+  color:transparent;-webkit-text-stroke:1.2px rgba(243,237,230,.55);
+  transition:color .35s ease,-webkit-text-stroke-color .35s ease,text-shadow .35s ease;
+}
+.refs-list li:hover{color:var(--craie);-webkit-text-stroke-color:transparent;text-shadow:0 0 24px rgba(255,45,126,.45);}
+@media (hover:none){.refs-list li{color:rgba(243,237,230,.85);-webkit-text-stroke:0;}}
