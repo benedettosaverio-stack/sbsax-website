@@ -238,3 +238,20 @@ document.querySelectorAll('.rv-track, .logo-track').forEach(track => {
     track.appendChild(c);
   });
 });
+
+// Vidéo de fond du hero : chargée après la page, en pause hors écran, jamais si animations réduites
+(function(){
+  const v = document.querySelector('.hero-bg video');
+  if(!v) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; // le poster reste affiché
+  const start = () => {
+    v.src = v.dataset.src;
+    v.addEventListener('playing', () => v.classList.add('on'), { once:true });
+    v.play().catch(() => v.classList.add('on'));
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }).observe(v.closest('.hero'));
+    }
+  };
+  if(document.readyState === 'complete') setTimeout(start, 300);
+  else window.addEventListener('load', () => setTimeout(start, 300));
+})();
