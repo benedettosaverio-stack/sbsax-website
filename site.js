@@ -228,3 +228,13 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
   drop.querySelectorAll('a').forEach(a => { if(a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page'); });
   document.querySelectorAll('.mobile-sub').forEach(a => { if(a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page'); });
 })();
+
+// Avis : bandeau défilant infini (copie des cartes, masquée aux lecteurs d'écran)
+document.querySelectorAll('.rv-track').forEach(track => {
+  Array.from(track.children).forEach(card => {
+    const c = card.cloneNode(true);
+    c.setAttribute('aria-hidden', 'true');
+    c.querySelectorAll('a,button').forEach(el => el.tabIndex = -1);
+    track.appendChild(c);
+  });
+});
