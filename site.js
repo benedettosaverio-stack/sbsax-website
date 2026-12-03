@@ -141,7 +141,7 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
   let mx = 0, my = 0, sp = 0;
   const applyHero = () => {
     if(!heroWrap) return;
-    heroWrap.style.transform = `translate(${mx}px, ${my + sp * 80}px) scale(${1 - sp * 0.06})`;
+    heroWrap.style.transform = `translate(${mx}px, ${my - sp * 60}px) scale(${1 - sp * 0.04})`;
     heroWrap.style.opacity = String(Math.max(0, 1 - sp * 1.2));
     if(lyres) lyres.style.opacity = String(0.55 * Math.max(0, 1 - sp * 1.5));
   };
@@ -212,36 +212,4 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
       b.style.transform = d < 90 ? `translate(${dx * (1 - d / 90) * 0.3}px, ${dy * (1 - d / 90) * 0.3}px)` : '';
     });
   }, { passive:true });
-
-  // Curseur vinyle
-  const ring = document.createElement('div'); ring.className = 'cursor-ring cursor-hidden'; ring.innerHTML = '<div></div>';
-  const dot = document.createElement('div'); dot.className = 'cursor-dot cursor-hidden';
-  const label = document.createElement('div'); label.className = 'cursor-label'; label.textContent = 'Voir';
-  document.body.append(ring, dot, label);
-  document.body.classList.add('cc');
-  let cx = -100, cy = -100, rx = cx, ry = cy;
-  document.addEventListener('mousemove', e => {
-    cx = e.clientX; cy = e.clientY;
-    ring.classList.remove('cursor-hidden');
-    if(!ring.classList.contains('hover')) dot.classList.remove('cursor-hidden');
-    dot.style.transform = `translate(${cx}px, ${cy}px) translate(-50%,-50%)`;
-    label.style.transform = `translate(${cx}px, ${cy + 28}px) translate(-50%,0)`;
-  });
-  document.documentElement.addEventListener('mouseleave', () => { ring.classList.add('cursor-hidden'); dot.classList.add('cursor-hidden'); label.classList.remove('show'); });
-  (function loop(){
-    rx += (cx - rx) * 0.18; ry += (cy - ry) * 0.18;
-    ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`;
-    requestAnimationFrame(loop);
-  })();
-  const interactive = 'a, button, summary, select, label';
-  document.addEventListener('mouseover', e => {
-    if(e.target.closest(interactive)){ ring.classList.add('hover'); dot.classList.add('cursor-hidden'); }
-    if(e.target.closest('.gallery-grid figure') && !e.target.closest('video')){ ring.classList.add('view'); label.classList.add('show'); }
-    if(e.target.closest('input, textarea, video')){ ring.classList.add('cursor-hidden'); dot.classList.add('cursor-hidden'); }
-  });
-  document.addEventListener('mouseout', e => {
-    if(e.target.closest(interactive)){ ring.classList.remove('hover'); dot.classList.remove('cursor-hidden'); }
-    if(e.target.closest('.gallery-grid figure')){ ring.classList.remove('view'); label.classList.remove('show'); }
-    if(e.target.closest('input, textarea, video')){ ring.classList.remove('cursor-hidden'); }
-  });
 })();
