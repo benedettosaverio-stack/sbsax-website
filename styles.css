@@ -525,3 +525,20 @@ html:not(.js) .score-stars{background-size:98% 100%,100% 100%;}
 .tracks a:hover::before,.tracks a:focus-visible::before{opacity:1;margin-right:0;}
 .tracks a:hover .tr-t{background:var(--brand);-webkit-background-clip:text;background-clip:text;color:transparent;}
 .tracks-note{margin-top:18px;font-size:14px;color:var(--craie-faint);}
+
+/* ---------- Comment ça se passe ---------- */
+.process{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,36px);margin-top:56px;position:relative;counter-reset:pr;}
+.process::before{content:'';position:absolute;left:9px;right:9px;top:9px;height:2px;background:var(--brand);opacity:.8;}
+.process li{position:relative;counter-increment:pr;}
+.pr-dot{position:relative;z-index:1;display:block;width:20px;height:20px;border-radius:50%;background:var(--nuit);box-shadow:inset 0 0 0 2px var(--rose),0 0 18px rgba(255,45,126,.45);margin-bottom:22px;transition:background .3s ease;}
+.process li:hover .pr-dot{background:var(--rose);}
+.process h3{font-family:var(--text);text-transform:none;font-weight:600;font-size:20px;letter-spacing:0;line-height:1.3;}
+.process h3::before{content:counter(pr,decimal-leading-zero);display:block;font-family:var(--display);font-size:15px;letter-spacing:.04em;color:var(--craie-faint);margin-bottom:6px;font-weight:400;}
+.process p{color:var(--craie-dim);font-size:16px;margin-top:8px;}
+.process p strong{color:var(--craie);font-weight:600;}
+.process-cta{margin-top:44px;}
+@media (max-width:900px){
+  .process{grid-template-columns:1fr;gap:30px;padding-left:38px;}
+  .process::before{left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto;}
+  .pr-dot{position:absolute;left:-38px;top:2px;margin:0;}
+}
