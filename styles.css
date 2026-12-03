@@ -445,3 +445,4 @@ body::after{content:'';position:fixed;inset:-5%;z-index:-1;pointer-events:none;
 .dep-mapwrap .dep-map{flex:1;}
 .dep-legend{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--craie-faint);}
 .dep-legend span{width:22px;height:0;border-top:2px dashed #7b2ff7;}
+#dep-map .dep-tiles{filter:invert(1) hue-rotate(195deg) brightness(.78) contrast(.92) saturate(.55);}

@@ -33,9 +33,10 @@
   function initMap(){
     map = L.map(mapEl, { zoomControl: true, scrollWheelZoom: false, attributionControl: true })
       .setView([ORIGIN.lat, ORIGIN.lon], 9);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-      maxZoom: 18, subdomains: 'abcd',
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    // Fond OpenStreetMap (sans clé), assombri en CSS pour coller au style du site
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18, className: 'dep-tiles',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
     // zone offerte (indicative : le calcul réel se fait à la distance par la route)
     L.circle([ORIGIN.lat, ORIGIN.lon], { radius: FREE_KM * 1000 / 1.25, color: '#7b2ff7', weight: 1.5, dashArray: '6 6', fillColor: '#7b2ff7', fillOpacity: 0.08, interactive: false }).addTo(map);
