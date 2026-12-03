@@ -213,3 +213,18 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
     });
   }, { passive:true });
 })();
+
+// Menu déroulant « Où je joue »
+(function(){
+  const drop = document.getElementById('nav-drop');
+  if(!drop) return;
+  const btn = drop.querySelector('.nav-drop-btn');
+  const setOpen = open => { drop.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', e => { e.stopPropagation(); setOpen(!drop.classList.contains('open')); });
+  document.addEventListener('click', e => { if(!drop.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape' && drop.classList.contains('open')){ setOpen(false); btn.focus(); } });
+  drop.addEventListener('focusout', e => { if(!drop.contains(e.relatedTarget)) setOpen(false); });
+  // page en cours
+  drop.querySelectorAll('a').forEach(a => { if(a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page'); });
+  document.querySelectorAll('.mobile-sub').forEach(a => { if(a.getAttribute('href') === location.pathname) a.setAttribute('aria-current', 'page'); });
+})();
