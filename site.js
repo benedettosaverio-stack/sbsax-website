@@ -230,7 +230,7 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
 })();
 
 // Avis : bandeau défilant infini (copie des cartes, masquée aux lecteurs d'écran)
-document.querySelectorAll('.rv-track').forEach(track => {
+document.querySelectorAll('.rv-track, .logo-track').forEach(track => {
   Array.from(track.children).forEach(card => {
     const c = card.cloneNode(true);
     c.setAttribute('aria-hidden', 'true');
