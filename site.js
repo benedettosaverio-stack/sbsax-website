@@ -90,7 +90,7 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
 
   // Titres révélés mot par mot
   document.querySelectorAll('main h2').forEach(h => {
-    h.innerHTML = h.textContent.trim().split(/\s+/).map((w,i) => `<span class="w" style="transition-delay:${i*0.05}s">${w}</span>`).join(' ');
+    h.innerHTML = h.textContent.trim().split(/[ \t\n\r]+/).map((w,i) => `<span class="w" style="transition-delay:${i*0.05}s">${w}</span>`).join(' ');
     h.classList.add('words');
   });
 

@@ -152,7 +152,7 @@
       "name": "Pouvez-vous jouer avec le DJ que nous avons déjà réservé ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. La formule Passage sur la soirée comprend une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste."
+        "text": "Oui. La formule Passage sur la soirée (349 €, hors déplacement) comprend une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste."
       }
     },
     {
@@ -254,7 +254,7 @@
         </div>
         <div class="offer">
           <span class="offer-name">Passage sur la soirée</span>
-          <span class="offer-price">Sur devis</span>
+          <span class="offer-price">349&nbsp;€<small>1 h, hors déplacement</small></span>
           <p>Votre DJ est déjà réservé&nbsp;? Je suis présent une heure et j'interviens trois fois dix minutes au sax pour relancer la piste.</p>
         </div>
       </div>
@@ -278,7 +278,33 @@
         </div>
       </div>
     </div>
-    <p class="offers-note">Interventions dans tout le Nord et les Hauts-de-France, à Paris et en Belgique. <a href="#contact">Vérifier ma date</a></p>
+    <p class="offers-note">Interventions dans tout le Nord et les Hauts-de-France, à Paris et en Belgique. <a href="#deplacement">Calculer mon déplacement</a></p>
+  </div>
+</section>
+
+<section class="section" id="deplacement">
+  <div class="wrap">
+    <h2 style="max-width:19ch">Combien coûte le déplacement&nbsp;?</h2>
+    <p class="lede reveal">Le déplacement est offert jusqu'à 30&nbsp;km de Valenciennes. Au-delà, chaque kilomètre en plus est compté 0,50&nbsp;€ à l'aller et au retour. Cherchez votre lieu de réception ou cliquez sur la carte.</p>
+    <div class="dep reveal">
+      <div class="dep-panel">
+        <form class="dep-form" id="dep-form" role="search" autocomplete="off">
+          <label for="dep-q">Ville ou adresse du lieu</label>
+          <div class="dep-field">
+            <input id="dep-q" type="search" placeholder="Ex. Lille, Arras, Mons…" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="dep-suggest">
+            <button type="submit" class="btn btn-primary">Calculer</button>
+          </div>
+          <ul class="dep-suggest" id="dep-suggest" role="listbox" hidden></ul>
+        </form>
+        <div class="dep-result" id="dep-result" aria-live="polite" data-state="idle">
+          <p class="dep-status">Le prix s'affiche ici, calculé sur la distance par la route depuis Valenciennes centre.</p>
+        </div>
+      </div>
+      <div class="dep-mapwrap">
+        <div class="dep-map" id="dep-map" role="application" aria-label="Carte : cliquez sur votre lieu pour calculer le déplacement"></div>
+        <p class="dep-legend"><span aria-hidden="true"></span>Zone en pointillés : déplacement offert (environ 30 km par la route)</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -381,7 +407,7 @@
       <details>
         <summary>Pouvez-vous jouer avec le DJ que nous avons déjà réservé&nbsp;?</summary>
         <div class="answer">
-          <p>Oui. C'est la formule «&nbsp;Passage sur la soirée&nbsp;»&nbsp;: une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste.</p>
+          <p>Oui. C'est la formule «&nbsp;Passage sur la soirée&nbsp;», à 349&nbsp;€ hors déplacement&nbsp;: une heure de présence et trois interventions de dix minutes au saxophone, calées avec votre DJ pour relancer la piste.</p>
         </div>
       </details>
       <details>
@@ -450,5 +476,6 @@
 </nav>
 
 <script src="site.js" defer></script>
+<script src="deplacement.js" defer></script>
 </body>
 </html>
