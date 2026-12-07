@@ -68,6 +68,7 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
       val('f-place') && `Lieu : ${val('f-place')}`,
       val('f-message') && `Projet : ${val('f-message')}`
     ].filter(Boolean);
+    track('contact_form');
     window.open(`https://wa.me/33652282531?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
     document.getElementById('form-fallback').classList.add('visible');
   });
@@ -255,3 +256,14 @@ document.querySelectorAll('.rv-track, .logo-track').forEach(track => {
   if(document.readyState === 'complete') setTimeout(start, 300);
   else window.addEventListener('load', () => setTimeout(start, 300));
 })();
+
+// Suivi des demandes de contact (Rampify, sans cookies, aucune donnée personnelle envoyée)
+function track(label){ try{ window.rampify && window.rampify.trackConversion({ label }); }catch(e){} }
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href]');
+  if(!a) return;
+  const h = a.getAttribute('href');
+  if(h.startsWith('tel:')) track('contact_phone');
+  else if(h.includes('wa.me/')) track('contact_whatsapp');
+  else if(h.startsWith('mailto:')) track('contact_email');
+});
