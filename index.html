@@ -39,6 +39,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/hero_large.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/logo-full-white.png">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100,400;100,500;100,600;125,800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 
@@ -192,8 +193,18 @@
 </script>
 </head>
 <body>
-<script>document.documentElement.classList.add('js');</script>
-<div class="intro-curtain" aria-hidden="true"><img src="assets/logo-symbol.png" alt="" width="372" height="230"></div>
+<script>document.documentElement.classList.add('js');(function(){var vue=false;try{vue=!!sessionStorage.getItem('intro');sessionStorage.setItem('intro','1');}catch(e){}document.documentElement.classList.add(vue?'intro-vue':'intro-joue');})();</script>
+<div class="intro-curtain" aria-hidden="true">
+  <svg viewBox="0 0 1552 990" width="1552" height="990">
+    <mask id="intro-trait" maskUnits="userSpaceOnUse" x="0" y="0" width="1552" height="990"><path pathLength="1" d="M453 177.5H649.5L513.4 315.4A56 56 0 1 0 592.6 394.6L911.4 73.4A56 56 0 0 1 990.6 152.6L829.4 315.4A56 56 0 1 0 908.6 394.6L1109 194H1178"/></mask>
+    <clipPath id="intro-nom"><rect y="540" width="1552" height="310"/></clipPath>
+    <clipPath id="intro-metier"><rect y="850" width="1552" height="140"/></clipPath>
+    <clipPath id="intro-symbole"><rect width="1552" height="540"/></clipPath>
+    <g mask="url(#intro-trait)"><image href="/assets/logo-full-white.png" width="1552" height="990" clip-path="url(#intro-symbole)"/></g>
+    <g class="intro-nom"><image href="/assets/logo-full-white.png" width="1552" height="990" clip-path="url(#intro-nom)"/></g>
+    <g class="intro-metier"><image href="/assets/logo-full-white.png" width="1552" height="990" clip-path="url(#intro-metier)"/></g>
+  </svg>
+</div>
 
 <a class="skip" href="#contenu">Aller au contenu</a>
 

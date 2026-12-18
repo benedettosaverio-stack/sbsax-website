@@ -85,7 +85,7 @@ document.querySelectorAll('.gallery-grid video').forEach(v => {
   const curtain = document.querySelector('.intro-curtain');
   if(curtain){
     curtain.addEventListener('animationend', e => { if(e.target === curtain) curtain.remove(); });
-    setTimeout(() => curtain.remove(), reduce ? 0 : 2200);
+    setTimeout(() => curtain.remove(), reduce ? 0 : 2800);
   }
 
   // Titres révélés mot par mot
